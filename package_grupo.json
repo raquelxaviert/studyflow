@@ -1,0 +1,43 @@
+{
+  "name": "studyflow",
+  "version": "1.0.0",
+  "description": "Sistema de organização de estudos com cronômetro e dashboard",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend:dev\"",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend:dev": "cd frontend && npm run dev",
+    "backend:install": "cd backend && npm install",
+    "frontend:install": "cd frontend && npm install",
+    "install:all": "npm run backend:install && npm run frontend:install",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "test": "npm run backend:test && npm run frontend:test",
+    "backend:test": "cd backend && npm test",
+    "frontend:test": "cd frontend && npm test",
+    "lint": "npm run backend:lint && npm run frontend:lint",
+    "backend:lint": "cd backend && npm run lint",
+    "frontend:lint": "cd frontend && npm run lint"
+  },
+  "keywords": [
+    "study",
+    "timer",
+    "dashboard",
+    "education",
+    "productivity"
+  ],
+  "authors": [
+    "Membro 1 <email1@example.com>",
+    "Membro 2 <email2@example.com>",
+    "Membro 3 <email3@example.com>",
+    "Membro 4 <email4@example.com>"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}

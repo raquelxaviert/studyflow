@@ -1,0 +1,215 @@
+{
+  "subjects": [
+    {
+      "id": "4b6d6811-6b25-4ba4-8d0f-8ad74aebe67f",
+      "name": "engenharia de software",
+      "notes": "",
+      "overview": "",
+      "meta": {},
+      "memory": [
+        {
+          "type": "question",
+          "text": null,
+          "at": 1756236364058,
+          "persona": "leigo",
+          "turnId": null
+        },
+        {
+          "type": "question",
+          "text": null,
+          "at": 1756236406569,
+          "persona": "leigo",
+          "turnId": null
+        },
+        {
+          "type": "answer",
+          "text": "a engenharia de software é essencial para construir aplicativos e Sistemas robustos",
+          "at": 1756236428264,
+          "turnId": ""
+        },
+        {
+          "type": "question",
+          "text": "O que você lembra sobre a palavra \"robustos\" no contexto de aplicativos e sistemas, e como isso se relaciona com a experiência do usuário final?",
+          "at": 1756236428265,
+          "persona": null,
+          "turnId": "e70afcb6-5e34-4762-9e33-6fcdce345825"
+        },
+        {
+          "type": "question",
+          "text": null,
+          "at": 1756236770156,
+          "persona": "leigo",
+          "turnId": null
+        },
+        {
+          "type": "answer",
+          "text": "teste",
+          "at": 1756236785608,
+          "turnId": ""
+        },
+        {
+          "type": "question",
+          "text": "O que você lembra sobre o significado da palavra \"teste\" e em quais contextos você já a usou ou ouviu?",
+          "at": 1756236785609,
+          "persona": null,
+          "turnId": "70f43e9b-9b2e-4f46-b89b-d2d7848ee608"
+        },
+        {
+          "type": "question",
+          "text": null,
+          "at": 1756244741726,
+          "persona": "leigo",
+          "turnId": null
+        },
+        {
+          "type": "answer",
+          "text": "De ***** nenhuma, porque essa matéria é uma desgraça.",
+          "at": 1756244765760,
+          "turnId": ""
+        },
+        {
+          "type": "question",
+          "text": "Tudo bem, você disse que a matéria é uma \"desgraça\".  O que, especificamente, te faz sentir assim?",
+          "at": 1756244765762,
+          "persona": null,
+          "turnId": "fd0738e8-024d-40a8-bb7e-bc76ac9d2ed6"
+        },
+        {
+          "type": "answer",
+          "text": "Engenharia de software é importante para construir aplicações e sistemas robustos.",
+          "at": 1756244832968,
+          "turnId": "fd0738e8-024d-40a8-bb7e-bc76ac9d2ed6"
+        },
+        {
+          "type": "question",
+          "text": "Se engenharia de software é importante para construir aplicações e sistemas robustos, como você explicaria a diferença entre robustez e escalabilidade em um contexto prático, usando exemplos de aplicativos que você conhece?",
+          "at": 1756244832969,
+          "persona": null,
+          "turnId": "b55c420c-3231-41f3-b6b0-c76641ac8a84"
+        },
+        {
+          "type": "question",
+          "text": null,
+          "at": 1756936447919,
+          "persona": "leigo",
+          "turnId": null
+        },
+        {
+          "type": "question",
+          "text": null,
+          "at": 1756936631450,
+          "persona": "leigo",
+          "turnId": null
+        },
+        {
+          "type": "question",
+          "text": null,
+          "at": 1756936663942,
+          "persona": "leigo",
+          "turnId": null
+        },
+        {
+          "type": "answer",
+          "text": "teste",
+          "at": 1756936671626,
+          "turnId": ""
+        },
+        {
+          "type": "question",
+          "text": "O que você lembra sobre a palavra \"teste\",  e como você a usaria em uma situação do seu dia a dia?",
+          "at": 1756936671627,
+          "persona": null,
+          "turnId": "883ecff5-0993-4dac-b0da-4c08909048e9"
+        },
+        {
+          "type": "question",
+          "text": null,
+          "at": 1756937048500,
+          "persona": "leigo",
+          "turnId": null
+        },
+        {
+          "type": "answer",
+          "text": "engenharia de software é uma área que estuda aí eu falo falo falo e",
+          "at": 1756937063962,
+          "turnId": ""
+        },
+        {
+          "type": "question",
+          "text": "O que você lembra sobre \"engenharia de software\" além de \"falar, falar, falar\"?",
+          "at": 1756937063964,
+          "persona": null,
+          "turnId": "74de24a3-1590-4019-9a8b-e2b3f03190e5"
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "id": "7ef68b04-f429-4b5e-8e56-7509a6358a64",
+      "subject_id": "4b6d6811-6b25-4ba4-8d0f-8ad74aebe67f",
+      "started_at": 1756236364051,
+      "finished_at": null,
+      "persona": null,
+      "score": null
+    },
+    {
+      "id": "f6a61760-1034-4b4d-8637-9ebbf1e5262f",
+      "subject_id": "4b6d6811-6b25-4ba4-8d0f-8ad74aebe67f",
+      "started_at": 1756236406558,
+      "finished_at": null,
+      "persona": null,
+      "score": null
+    },
+    {
+      "id": "ba4510b3-a520-4b4e-8358-b5f139975638",
+      "subject_id": "4b6d6811-6b25-4ba4-8d0f-8ad74aebe67f",
+      "started_at": 1756236770131,
+      "finished_at": null,
+      "persona": null,
+      "score": null
+    },
+    {
+      "id": "5ebf3ae2-4bb5-4442-91c4-b21aa74cd21c",
+      "subject_id": "4b6d6811-6b25-4ba4-8d0f-8ad74aebe67f",
+      "started_at": 1756244741648,
+      "finished_at": 1756244861166,
+      "persona": "leigo",
+      "score": null,
+      "confidence": 5
+    },
+    {
+      "id": "d209ad1d-d751-475a-b079-27c110a0f843",
+      "subject_id": "4b6d6811-6b25-4ba4-8d0f-8ad74aebe67f",
+      "started_at": 1756936447817,
+      "finished_at": 1756936588969,
+      "persona": "leigo",
+      "score": null,
+      "confidence": 1
+    },
+    {
+      "id": "9a1cd0f1-e308-43e5-a824-b98ef3de0e48",
+      "subject_id": "4b6d6811-6b25-4ba4-8d0f-8ad74aebe67f",
+      "started_at": 1756936631422,
+      "finished_at": null,
+      "persona": null,
+      "score": null
+    },
+    {
+      "id": "ddd3672c-afe7-4c9d-a0fc-eafd256be2dc",
+      "subject_id": "4b6d6811-6b25-4ba4-8d0f-8ad74aebe67f",
+      "started_at": 1756936663921,
+      "finished_at": null,
+      "persona": null,
+      "score": null
+    },
+    {
+      "id": "a5d5065c-d3c2-44a7-a84c-b13512902848",
+      "subject_id": "4b6d6811-6b25-4ba4-8d0f-8ad74aebe67f",
+      "started_at": 1756937048477,
+      "finished_at": null,
+      "persona": null,
+      "score": null
+    }
+  ]
+}

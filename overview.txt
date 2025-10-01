@@ -1,0 +1,47 @@
+aqui vai um **resumão enxuto** da aplicação, no estilo que você pode colar num `.txt` e usar com o Copilot pra gerar boilerplate de código:
+
+---
+
+**Nome**: Estudaí – organizador + tutor socrático por voz
+
+**Objetivo**: Ajudar alunos a organizar estudos por disciplina e consolidar aprendizado com diálogo socrático guiado por IA.
+
+**Principais features**:
+
+1. **Matérias** – CRUD simples (nome, notas/anotações).
+2. **Sessão de estudo** – cronômetro integrado, registra tempo por matéria.
+3. **Tutor socrático (voz)** – ao finalizar a sessão:
+
+   * usuário explica em voz alta;
+   * escolhe persona da IA (criança/leigo/especialista);
+   * IA conduz diálogo de 5–6 turnos, uma pergunta por vez, via TTS;
+   * aluno responde por voz (STT);
+   * feedback final com pontos fortes/fracos.
+4. **Dashboard** – gráficos simples: horas por matéria + taxa de acerto nas perguntas.
+5. **Histórico** – lista sessões com duração, persona escolhida e score.
+
+**Tecnologia sugerida**:
+
+* Frontend: React ou Vue (uso da Web Speech API para STT/TTS, fallback opcional).
+* Backend: Node/Express ou FastAPI.
+* DB: SQLite ou PostgreSQL.
+* IA: Gemini API (free tier) ou Ollama local com Llama 3.1 (adapter plugável).
+
+**API endpoints (mínimos)**:
+
+* `/subjects` – CRUD de matérias.
+* `/sessions` – iniciar/finalizar sessão.
+* `/dialog/start` – iniciar diálogo com persona.
+* `/dialog/next` – enviar resposta do aluno e receber próxima pergunta.
+* `/stats` – retornar dados de dashboard.
+
+**MVP dividido em 4 histórias**:
+
+1. CRUD matérias + timer de sessão.
+2. Voz in/out (STT/TTS).
+3. Tutor socrático (adapter LLM + loop de perguntas).
+4. Dashboard + histórico de sessões.
+
+---
+
+quer que eu também monte um **README.md inicial** (com esse resumo já formatado em seções de objetivos, features, stack, papéis) pra você só jogar no repo do grupo?

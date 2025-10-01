@@ -1,0 +1,5 @@
+node_modules/
+engsoftware.db
+/.env
+dist/
+*.log
